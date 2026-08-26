@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=cachyOS-nord
+Comment=A CachyOS Nord GtkTheme
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+Name=cachyOS-nord
+GtkTheme=cachyOS-nord
+IconTheme=char-white
+CursorTheme=Breeze_Dark
+MetacityTheme=cachyOS-nord
